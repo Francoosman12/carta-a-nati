@@ -8,6 +8,6 @@ export const letter = {
     "¿Cuál será la próxima meta? ¿Cuál será el próximo destino? ¿Armamos el viaje? Vos hacés la lista de ropa y yo preparo el itinerario. Así te amo, así nos amamos: acompañándonos, soñando y construyendo juntos.",
     "Qué linda es la vida a tu lado. Gracias por tu sonrisa, por tu apoyo y también por tus correcciones, porque de ellas también aprendo. Gracias por hacerme feliz, amor mío.",
   ],
-  closing: "Te amo, pipi.",
+  closing: "Te amo, pipi. Feliz Navidad",
   signature: "Franco",
 }
